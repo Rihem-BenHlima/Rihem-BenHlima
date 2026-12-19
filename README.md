@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/virtual-snake.svg" alt="Contribution snake animation" width="100%" />
+  <img src="assets/Wallpaper.png" width="75%">
 </p>
 
 ---
