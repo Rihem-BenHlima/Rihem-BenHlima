@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/Wallpaper.png" width="100%">
+  <img src="assets/Wallpaper.png" width="85%">
 </p>
 
 ---
