@@ -23,9 +23,9 @@
 ## 🧠 What I do
 
 * 🤖 Machine learning & deep learning: time-series forecasting, anomaly detection, text classification
-* 💬 NLP & LLMs: fine-tuning transformers (CamemBERT, SetFit), RAG with hybrid search, local LLMs with Ollama, LLM agents with LangGraph, MCP tools, tool-grounded assistants, prompts designed with cost and latency in mind
+* 💬 NLP & LLMs: fine-tuning Hugging Face transformers, RAG with hybrid search, local LLMs with Ollama, LLM agents with LangGraph, MCP tools, prompts designed with cost and latency in mind
 * 🕸️ Data engineering: web scraping at scale, cleaning pipelines, streaming ingestion on AWS (Kinesis, Lambda, S3)
-* 🚢 MLOps & deployment: SageMaker endpoints, FastAPI, Docker Compose, Redis caching, CI with GitHub Actions
+* 🚢 MLOps & deployment: SageMaker endpoints, FastAPI, Docker Compose, CI/CD (continuous integration and delivery) with GitHub Actions
 * 📊 Data apps & BI: Streamlit, React/TypeScript, Chart.js, Power BI
 
 ---
