@@ -25,7 +25,7 @@
 * 🤖 Machine learning & deep learning: time-series forecasting, anomaly detection, text classification
 * 💬 NLP & LLMs: fine-tuning transformers (CamemBERT, SetFit), RAG with hybrid search, local LLMs with Ollama, LLM agents with LangGraph, MCP tools, tool-grounded assistants, prompts designed with cost and latency in mind
 * 🕸️ Data engineering: web scraping at scale, cleaning pipelines, streaming ingestion on AWS (Kinesis, Lambda, S3)
-* 🚢 MLOps & deployment: SageMaker endpoints, FastAPI, Docker Compose, Redis caching, CI/CD with GitHub Actions
+* 🚢 MLOps & deployment: SageMaker endpoints, FastAPI, Docker Compose, Redis caching, CI with GitHub Actions
 * 📊 Data apps & BI: Streamlit, React/TypeScript, Chart.js, Power BI
 
 ---
